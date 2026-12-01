@@ -1,1 +1,2 @@
-[{"at":"2026-12-01T01:10:36.473Z","stateFound":true,"readings":2887,"gauges":2887,"silent":127,"floods":31,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-11-30","pages":1,"rows":9951,"finished":true},"quiet":22,"removed":1,"seconds":9}]
+[{"at":"2026-12-01T01:10:36.473Z","stateFound":true,"readings":2887,"gauges":2887,"silent":127,"floods":31,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-11-30","pages":1,"rows":9951,"finished":true},"quiet":22,"removed":1,"seconds":9},
+{"at":"2026-12-01T02:10:35.798Z","stateFound":true,"readings":2887,"gauges":2887,"silent":126,"floods":31,"newAreas":0,"newAbouts":0,"seconds":6}]
