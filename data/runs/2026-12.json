@@ -162,4 +162,5 @@
 {"at":"2026-12-07T22:10:42.071Z","stateFound":true,"readings":2907,"gauges":2907,"silent":72,"floods":1,"newAreas":0,"newAbouts":0,"seconds":1},
 {"at":"2026-12-07T23:10:43.267Z","stateFound":true,"readings":2907,"gauges":2907,"silent":67,"floods":1,"newAreas":0,"newAbouts":0,"seconds":3},
 {"at":"2026-12-08T00:10:41.000Z","stateFound":true,"readings":2907,"gauges":2907,"silent":79,"floods":1,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-07","pages":20,"rows":200000,"finished":false,"stopped":"https://environment.data.gov.uk/flood-monitoring/data/readings.csv?parameter=level&startdate=2026-12-07&enddate=2026-12-07&_limit=10000&_offset=200000: HTTP 503"},"seconds":1194},
-{"at":"2026-12-08T02:10:38.211Z","stateFound":true,"readings":2907,"gauges":2907,"silent":111,"floods":1,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-07","pages":40,"rows":387748,"finished":true},"quiet":11,"removed":1,"seconds":1157}]
+{"at":"2026-12-08T02:10:38.211Z","stateFound":true,"readings":2907,"gauges":2907,"silent":111,"floods":1,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-07","pages":40,"rows":387748,"finished":true},"quiet":11,"removed":1,"seconds":1157},
+{"at":"2026-12-08T03:10:38.843Z","stateFound":true,"readings":2907,"gauges":2907,"silent":106,"floods":1,"newAreas":0,"newAbouts":0,"seconds":2}]
