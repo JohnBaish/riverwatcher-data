@@ -469,4 +469,5 @@
 {"at":"2026-12-20T20:10:44.154Z","stateFound":true,"readings":2907,"gauges":2907,"silent":78,"floods":28,"newAreas":0,"newAbouts":0,"seconds":4},
 {"at":"2026-12-20T22:10:39.721Z","stateFound":true,"readings":2907,"gauges":2907,"silent":86,"floods":29,"newAreas":1,"newAbouts":1,"seconds":2},
 {"at":"2026-12-20T23:10:38.440Z","stateFound":true,"readings":2907,"gauges":2907,"silent":81,"floods":29,"newAreas":0,"newAbouts":0,"seconds":3},
-{"at":"2026-12-21T00:10:40.615Z","stateFound":true,"readings":2907,"gauges":2907,"silent":89,"floods":29,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-20","pages":24,"rows":240000,"finished":false,"stopped":"out of time"},"seconds":1221}]
+{"at":"2026-12-21T00:10:40.615Z","stateFound":true,"readings":2907,"gauges":2907,"silent":89,"floods":29,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-20","pages":24,"rows":240000,"finished":false,"stopped":"out of time"},"seconds":1221},
+{"at":"2026-12-21T01:10:43.066Z","stateFound":true,"readings":2907,"gauges":2907,"silent":98,"floods":29,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2026-12-20","pages":39,"rows":378113,"finished":true},"quiet":14,"removed":1,"seconds":1018}]
