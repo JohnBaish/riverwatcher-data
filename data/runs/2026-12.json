@@ -553,4 +553,5 @@
 {"at":"2026-12-24T11:11:05.155Z","stateFound":true,"readings":2907,"gauges":2907,"silent":52,"floods":10,"newAreas":5,"newAbouts":5,"seconds":19},
 {"at":"2026-12-24T12:10:46.310Z","stateFound":true,"readings":2907,"gauges":2907,"silent":74,"floods":11,"newAreas":0,"newAbouts":1,"seconds":9},
 {"at":"2026-12-24T13:10:44.412Z","stateFound":true,"readings":2907,"gauges":2907,"silent":99,"floods":11,"newAreas":0,"newAbouts":0,"seconds":23},
-{"at":"2026-12-24T14:10:47.431Z","stateFound":true,"readings":2907,"gauges":2907,"silent":70,"floods":10,"newAreas":0,"newAbouts":0,"seconds":4}]
+{"at":"2026-12-24T14:10:47.431Z","stateFound":true,"readings":2907,"gauges":2907,"silent":70,"floods":10,"newAreas":0,"newAbouts":0,"seconds":4},
+{"at":"2026-12-24T15:10:43.632Z","stateFound":true,"readings":2907,"gauges":2907,"silent":83,"floods":10,"newAreas":0,"newAbouts":0,"seconds":9}]
