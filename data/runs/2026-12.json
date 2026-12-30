@@ -686,4 +686,5 @@
 {"at":"2026-12-30T06:10:46.140Z","stateFound":true,"readings":2905,"gauges":2905,"silent":80,"floods":9,"newAreas":0,"newAbouts":0,"seconds":9},
 {"at":"2026-12-30T07:10:49.166Z","stateFound":true,"floodsFailed":"https://environment.data.gov.uk/flood-monitoring/id/floods: HTTP 503","readings":2905,"gauges":2905,"silent":62,"floods":9,"newAreas":0,"newAbouts":0,"seconds":34},
 {"at":"2026-12-30T08:11:05.979Z","stateFound":true,"readings":2905,"gauges":2905,"silent":41,"floods":9,"newAreas":0,"newAbouts":0,"seconds":5},
-{"at":"2026-12-30T09:10:55.041Z","stateFound":true,"readings":2905,"gauges":2905,"silent":37,"floods":4,"newAreas":0,"newAbouts":0,"seconds":6}]
+{"at":"2026-12-30T09:10:55.041Z","stateFound":true,"readings":2905,"gauges":2905,"silent":37,"floods":4,"newAreas":0,"newAbouts":0,"seconds":6},
+{"at":"2026-12-30T10:10:44.435Z","stateFound":true,"readings":2905,"gauges":2905,"silent":40,"floods":4,"newAreas":0,"newAbouts":0,"seconds":2}]
