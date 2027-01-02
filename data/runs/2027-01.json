@@ -20,4 +20,5 @@
 {"at":"2027-01-01T20:10:39.406Z","stateFound":true,"readings":2905,"gauges":2905,"silent":82,"floods":21,"newAreas":0,"newAbouts":0,"seconds":1},
 {"at":"2027-01-01T21:10:40.054Z","stateFound":true,"readings":2905,"gauges":2905,"silent":110,"floods":21,"newAreas":0,"newAbouts":0,"seconds":7},
 {"at":"2027-01-01T22:10:39.707Z","stateFound":true,"readings":2904,"gauges":2904,"silent":91,"floods":21,"newAreas":0,"newAbouts":0,"seconds":3},
-{"at":"2027-01-01T23:10:35.685Z","stateFound":true,"readings":2904,"gauges":2904,"silent":87,"floods":21,"newAreas":0,"newAbouts":0,"seconds":3}]
+{"at":"2027-01-01T23:10:35.685Z","stateFound":true,"readings":2904,"gauges":2904,"silent":87,"floods":21,"newAreas":0,"newAbouts":0,"seconds":3},
+{"at":"2027-01-02T00:10:40.431Z","stateFound":true,"readings":2904,"gauges":2904,"silent":97,"floods":21,"newAreas":0,"newAbouts":0,"dayFile":{"date":"2027-01-01","pages":13,"rows":130000,"finished":false,"stopped":"https://environment.data.gov.uk/flood-monitoring/data/readings.csv?parameter=level&startdate=2027-01-01&enddate=2027-01-01&_limit=10000&_offset=130000: HTTP 503"},"seconds":597}]
